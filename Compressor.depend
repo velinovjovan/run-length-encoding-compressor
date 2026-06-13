@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1781363092 source:c:\users\jowwa\desktop\compressor\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
